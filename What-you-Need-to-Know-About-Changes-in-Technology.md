@@ -1,0 +1,3 @@
+Do you know what changes in technology that supply chain management systems currently must meet? This article will cover 5 of the most common advancements in technology. Read to know how your company can be prepared to stay up to speed!
+
+[Demand forecasting](https://www.avercast.com/demand-planning-software) in the supply chain is an option many turn to. It can be hard to understand not only what consumer demand is going to be, but also how your company can meet that demand. Demand planning and forecasting give you the information you need to make plans to meet upcoming demand trends. Learn more : https://steemit.com/demandplanning/@avercastllc/what-you-need-to-know-about-changes-in-technology
