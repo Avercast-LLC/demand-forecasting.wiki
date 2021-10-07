@@ -1,0 +1,2 @@
+[demand planning solutions](https://www.avercast.com/demand-planning-software) allow demand planners to use forecasts to purchase the correct type and quantity of materials. 
+Learn more at: https://www.techdirectory.io/articles/everything-you-need-to-know-about-demand-planners
