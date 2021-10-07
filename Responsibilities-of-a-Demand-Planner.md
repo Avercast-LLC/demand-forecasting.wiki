@@ -1,1 +1,1 @@
-To understand the role of a demand planner, it’s important to first understand the concept of [demand planning software](https://www.avercast.com/demand-planning-software).
+To understand the role of a demand planner, it’s important to first understand the concept of [demand planning software](https://www.avercast.com/demand-planning-software). Learn more : https://www.atoallinks.com/2021/responsibilities-of-a-demand-planner/
